@@ -1,0 +1,19 @@
+body {
+	background-color: #EEE;
+}
+.card-body {
+	background-color: #FFFFF0;	
+}
+h4 {
+	margin-bottom: 15px;
+}
+#surnameOutput,
+#firstNameOutput {
+	color: #DC143C;
+}
+
+#genderOutput,
+#birthYearOutput {
+	font-weight: 500;
+	font-style: italic;
+}
